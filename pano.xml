@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="6.1.14" start="node4" apprev="18105">
+  <panorama id="node4">
+    <input overlap="1" levelbias="0.400" leveltilesize="510" levelingpitch="-1.55001" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1944" levelingroll="0.61934" levelbiashidpi="1.000" width="1944">
+      <level height="1944" predecode="0" width="1944" preload="0"/>
+      <level height="972" predecode="0" width="972" preload="0"/>
+      <level height="486" predecode="1" width="486" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="0" fov="70" pan="-89.24"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="270" tilt="90" fov="120" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" author="" heading="0" copyright="" info="" nodeid="node4" tags="ЭКВ" datetime="18.07.2025 17:28" comment="" title="Комната" source="" longitude="" latitude=""/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label enabled="1" bordercolor="0x000000" backgroundcolor="0xffffff" background="1" backgroundalpha="1" border="1" height="20" borderradius="1" textalpha="1" wordwrap="1" borderalpha="1" width="180" textcolor="0x000000"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundcolor="0x0000ff" backgroundalpha="0.25098" mode="0" borderalpha="1"/>
+      <hotspot description="" id="Point01" tilt="-1.43" skinid="ht_node" title="Прихожая" url="{node1}" target="146.2/-7.6/70.0" pan="-226.87"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" enabled="1" blendtime="1" zoomoutpause="1" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" zoomin="0" zoomfov="20" zoomafterinfov="90" softedge="0" zoomafteroutfov="20"/>
+    <autorotate enabled="1" nodefilter="" returntohorizon="0.500" useanimation="0" startloaded="1" delay="0.00" nodedelay="0.00" noderandom="1" speed="0.100"/>
+    <flyintransition enabled="1" speed="0.50"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" lockedwheel="0" rubberband="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" dblclickfullscreen="0" simulatemass="1" lockedmouse="0" speedwheel="1" lockedkeyboardzoom="0" contextprojections="0" hideabout="0" sensitivity="8" contextvr="1"/>
+  </panorama>
+  <panorama id="node1">
+    <input overlap="1" levelbias="0.400" leveltilesize="510" levelingpitch="-1.6446" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1944" levelingroll="-1.92807" levelbiashidpi="1.000" width="1944">
+      <level height="1944" predecode="0" width="1944" preload="0"/>
+      <level height="972" predecode="0" width="972" preload="0"/>
+      <level height="486" predecode="1" width="486" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="0" fov="70" pan="-91.47"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="270" tilt="90" fov="120" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" author="" heading="0" copyright="" info="" nodeid="node1" tags="ЭКВ" datetime="18.07.2025 17:30" comment="" title="Прихожая" source="" longitude="" latitude=""/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label enabled="1" bordercolor="0x000000" backgroundcolor="0xffffff" background="1" backgroundalpha="1" border="1" height="20" borderradius="1" textalpha="1" wordwrap="1" borderalpha="1" width="180" textcolor="0x000000"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundcolor="0x0000ff" backgroundalpha="0.25098" mode="0" borderalpha="1"/>
+      <hotspot description="" id="Point01" tilt="-0.13" skinid="ht_node" title="Санузел" url="{node5}" target="-172.7/0.0/70.0" pan="-105.45"/>
+      <hotspot description="" id="Point02" tilt="0.92" skinid="ht_node" title="Кухня" url="{node2}" target="92.3/0.0/76.7" pan="-87.91"/>
+      <hotspot description="" id="Point03" tilt="-3.98" skinid="ht_node" title="Комната" url="{node4}" target="-19.6/0.3/70.0" pan="-360"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" enabled="1" blendtime="1" zoomoutpause="1" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" zoomin="0" zoomfov="20" zoomafterinfov="90" softedge="0" zoomafteroutfov="20"/>
+    <autorotate enabled="1" nodefilter="" returntohorizon="0.500" useanimation="0" startloaded="1" delay="0.00" nodedelay="0.00" noderandom="1" speed="0.100"/>
+    <flyintransition enabled="1" speed="0.50"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" lockedwheel="0" rubberband="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" dblclickfullscreen="0" simulatemass="1" lockedmouse="0" speedwheel="1" lockedkeyboardzoom="0" contextprojections="0" hideabout="0" sensitivity="8" contextvr="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input overlap="1" levelbias="0.400" leveltilesize="510" levelingpitch="0.929655" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1944" levelingroll="-0.661737" levelbiashidpi="1.000" width="1944">
+      <level height="1944" predecode="0" width="1944" preload="0"/>
+      <level height="972" predecode="0" width="972" preload="0"/>
+      <level height="486" predecode="1" width="486" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="0" fov="76.67" pan="92.28"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="270" tilt="90" fov="120" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" author="" heading="0" copyright="" info="" nodeid="node2" tags="ЭКВ" datetime="18.07.2025 17:30" comment="" title="Кухня" source="" longitude="" latitude=""/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label enabled="1" bordercolor="0x000000" backgroundcolor="0xffffff" background="1" backgroundalpha="1" border="1" height="20" borderradius="1" textalpha="1" wordwrap="1" borderalpha="1" width="180" textcolor="0x000000"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundcolor="0x0000ff" backgroundalpha="0.25098" mode="0" borderalpha="1"/>
+      <hotspot description="" id="Point01" tilt="-4.38" skinid="ht_node" title="Прихожая" url="{node1}" target="60.4/-7.7/70.0" pan="-98.7"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" enabled="1" blendtime="1" zoomoutpause="1" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" zoomin="0" zoomfov="20" zoomafterinfov="90" softedge="0" zoomafteroutfov="20"/>
+    <autorotate enabled="1" nodefilter="" returntohorizon="0.500" useanimation="0" startloaded="1" delay="0.00" nodedelay="0.00" noderandom="1" speed="0.100"/>
+    <flyintransition enabled="1" speed="0.50"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" lockedwheel="0" rubberband="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" dblclickfullscreen="0" simulatemass="1" lockedmouse="0" speedwheel="1" lockedkeyboardzoom="0" contextprojections="0" hideabout="0" sensitivity="8" contextvr="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input overlap="1" levelbias="0.400" leveltilesize="510" levelingpitch="-0.982307" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1944" levelingroll="0.788849" levelbiashidpi="1.000" width="1944">
+      <level height="1944" predecode="0" width="1944" preload="0"/>
+      <level height="972" predecode="0" width="972" preload="0"/>
+      <level height="486" predecode="1" width="486" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="0" fov="70" pan="-172.72"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="270" tilt="90" fov="120" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" author="" heading="0" copyright="" info="" nodeid="node5" tags="ЭКВ" datetime="18.07.2025 17:31" comment="" title="Санузел" source="" longitude="" latitude=""/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label enabled="1" bordercolor="0x000000" backgroundcolor="0xffffff" background="1" backgroundalpha="1" border="1" height="20" borderradius="1" textalpha="1" wordwrap="1" borderalpha="1" width="180" textcolor="0x000000"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundcolor="0x0000ff" backgroundalpha="0.25098" mode="0" borderalpha="1"/>
+      <hotspot description="" id="Point01" tilt="0.37" skinid="ht_node" title="Прихожая" url="{node1}" target="-9.7/-4.9/70.0" pan="-351.41"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" enabled="1" blendtime="1" zoomoutpause="1" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" zoomin="0" zoomfov="20" zoomafterinfov="90" softedge="0" zoomafteroutfov="20"/>
+    <autorotate enabled="1" nodefilter="" returntohorizon="0.500" useanimation="0" startloaded="1" delay="0.00" nodedelay="0.00" noderandom="1" speed="0.100"/>
+    <flyintransition enabled="1" speed="0.50"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" lockedwheel="0" rubberband="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" dblclickfullscreen="0" simulatemass="1" lockedmouse="0" speedwheel="1" lockedkeyboardzoom="0" contextprojections="0" hideabout="0" sensitivity="8" contextvr="1"/>
+  </panorama>
+  <masternode>
+    <userdata customnodeid="" description="" author="" heading="0" copyright="" info="" nodeid="master" tags="" datetime="" comment="" title="" source="" longitude="" latitude=""/>
+  </masternode>
+</tour>
